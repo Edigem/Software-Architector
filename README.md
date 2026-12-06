@@ -4,7 +4,7 @@
 
 Turns a dictated idea into a finished project in one conversation: requirements → briefing → spec → tickets → executor subagents → code review with a junk-code and security audit → blind acceptance. You can see the progress, down to every action of every agent, on the panel on the right in VS Code.
 
-Created by Shleyger Ram.
+Maintained by Edigem. Based on the original by Shleyger Ram ([shleyger-dotcom/Software-Architector](https://github.com/shleyger-dotcom/Software-Architector)).
 
 ## What "delivered" means
 
@@ -46,7 +46,7 @@ The result has three possible forms, and the user hears it first:
 In Claude Code (VS Code or terminal), once. The first command adds this GitHub repository as a plugin marketplace, the second installs the plugin from it:
 
 ```
-/plugin marketplace add shleyger-dotcom/Software-Architector
+/plugin marketplace add Edigem/Software-Architector
 /plugin install software-architector@software-architector
 ```
 

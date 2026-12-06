@@ -46,9 +46,9 @@ class Base(unittest.TestCase):
         self.cwd = os.getcwd()
         os.chdir(self.root)
         for k in ("GIT_AUTHOR_NAME", "GIT_COMMITTER_NAME"):
-            os.environ[k] = "shleyger-dotcom"
+            os.environ[k] = "Edigem"
         for k in ("GIT_AUTHOR_EMAIL", "GIT_COMMITTER_EMAIL"):
-            os.environ[k] = "shleyger@gmail.com"
+            os.environ[k] = "edigem@users.noreply.github.com"
 
     def tearDown(self):
         os.chdir(self.cwd)

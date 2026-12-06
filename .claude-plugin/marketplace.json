@@ -1,8 +1,7 @@
 {
   "name": "software-architector",
   "owner": {
-    "name": "shleyger-dotcom",
-    "email": "shleyger@gmail.com"
+    "name": "Edigem"
   },
   "description": "Marketplace for the Software-Architector plugin",
   "plugins": [
